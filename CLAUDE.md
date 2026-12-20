@@ -1,5 +1,7 @@
 # CLAUDE.md — CivicLens
 
+@AGENTS.md
+
 This repo holds part of **CivicLens**: the static-site renderer (`render/build.ts`) and its
 plans (`plans/`). The rules below are the CivicLens project contract. Follow them on every task.
 
@@ -34,6 +36,23 @@ plans (`plans/`). The rules below are the CivicLens project contract. Follow the
 - Primary sources only.
 - Freeze samples to `SOURCES.md` before writing any agent that consumes the source.
 - Probe the live source before building on it.
+
+## Project integrity
+
+- Use primary sources for published factual claims.
+- Preserve provenance and reproducibility.
+- Never substitute missing data with invented values.
+- Distinguish correlation from causation.
+- Preserve negative statistical findings.
+- Follow existing preregistration and analysis guards.
+
+## Delivery verification
+
+- Verify changes against representative real data.
+- Confirm extracted records reach the intended output.
+- Investigate unexpected zero-row results.
+- Check that displayed totals belong to the correct member.
+- Verify public deployment before reporting it as live.
 
 ## Workflow
 
